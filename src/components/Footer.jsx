@@ -14,12 +14,12 @@ export default function Footer() {
         <div className="footer-top-grid">
           <div className="footer-brand-col">
             <div className="footer-brand-title">
-              <span className="footer-name">CHANDAN<span className="brand-dot">.</span></span>
-              <span className="footer-role">AI UGC CREATOR</span>
+              <span className="footer-name">FRAME RUSH<span className="brand-dot">.</span></span>
+              <span className="footer-role">AI CREATIVE STUDIO</span>
             </div>
             <p className="footer-tagline">
-              Crafting high-retention AI video creatives, virtual creator UGC, and product commercials 
-              for modern US e-commerce brands.
+              A founder-led AI creative studio producing AI-powered product video advertisements, 
+              UGC-style ads, and cinematic commercials for modern e-commerce brands.
             </p>
             <div className="footer-contact-link-wrap">
               <span className="footer-contact-label">Direct Contact:</span>
@@ -35,20 +35,20 @@ export default function Footer() {
               <li><a href="#hero">Overview</a></li>
               <li><a href="#work">Selected Spec Work</a></li>
               <li><a href="#services">Services & Formats</a></li>
-              <li><a href="#why-me">Why Work With Me</a></li>
+              <li><a href="#about">About Frame Rush</a></li>
               <li><a href="#process">Creative Process</a></li>
               <li><a href="#contact">Contact</a></li>
             </ul>
           </div>
 
           <div className="footer-focus-col">
-            <span className="footer-col-heading">FOCUS & EXPERTISE</span>
+            <span className="footer-col-heading">STUDIO SERVICES</span>
             <ul className="footer-focus-list">
-              <li>AI UGC Video Ads (TikTok & Meta)</li>
-              <li>Hyper-Realistic AI Personas</li>
-              <li>Macro Product Demonstrations</li>
-              <li>D2C Commercial Spec Concepts</li>
-              <li>High-Retention Creative Iteration</li>
+              <li>AI-Powered Product Video Ads</li>
+              <li>UGC-Style Video Ads</li>
+              <li>Cinematic Product Commercials</li>
+              <li>Social Media Ad Creatives</li>
+              <li>Product Demonstrations</li>
             </ul>
           </div>
         </div>
@@ -59,10 +59,10 @@ export default function Footer() {
             <span className="disclaimer-tag">INDEPENDENT CREATIVE SPEC AD DISCLAIMER</span>
           </div>
           <p className="disclaimer-body">
-            All company names, brand names, product references, and trademarks (including but not limited to HASK®, 
-            OCOOKER®, and referenced cosmetic lines) depicted across this portfolio are the registered intellectual property 
+            All company names, brand names, product references, and trademarks (including but not limited to OCOOKER® 
+            and referenced cosmetic lines) depicted across this portfolio are the registered intellectual property 
             of their respective trademark holders. The video materials, creative concepts, and demonstrations featured here 
-            are <strong>unofficial spec advertisements and independent concepts</strong> produced exclusively for portfolio 
+            are <strong>unofficial spec advertisements and independent concepts</strong> produced exclusively for studio 
             demonstration purposes to display AI-assisted video production and creative capabilities. 
             No endorsement, direct sponsorship, official client relationship, or commercial partnership is claimed or implied.
           </p>
@@ -71,7 +71,7 @@ export default function Footer() {
         {/* Bottom Bar: Copyright & Back-to-Top */}
         <div className="footer-bottom-bar">
           <p className="copyright-text">
-            © 2026 Chandan. All rights reserved. Chandan AI UGC Creator.
+            © 2026 FRAME RUSH. All rights reserved. AI Creative Studio.
           </p>
 
           <a href="#hero" onClick={scrollToTop} className="back-to-top" aria-label="Back to top of page">

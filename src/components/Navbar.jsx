@@ -20,15 +20,15 @@ export default function Navbar() {
       <div className="container navbar-container">
         {/* Brand Logo */}
         <a href="#hero" className="navbar-brand" onClick={closeMenu}>
-          <span className="brand-name">CHANDAN<span className="brand-dot">.</span></span>
-          <span className="brand-tag">AI UGC</span>
+          <span className="brand-name">FRAME RUSH<span className="brand-dot">.</span></span>
+          <span className="brand-tag">AI CREATIVE STUDIO</span>
         </a>
 
         {/* Desktop Navigation Links */}
         <nav className="navbar-links" aria-label="Main Navigation">
           <a href="#work" className="nav-link">Work</a>
           <a href="#services" className="nav-link">Services</a>
-          <a href="#why-me" className="nav-link">Why Me</a>
+          <a href="#about" className="nav-link">About</a>
           <a href="#process" className="nav-link">Process</a>
           <a href="#contact" className="nav-link">Contact</a>
         </nav>
@@ -36,7 +36,7 @@ export default function Navbar() {
         {/* Desktop CTA */}
         <div className="navbar-action">
           <a href="#contact" className="btn btn-secondary navbar-cta">
-            Let's Talk
+            Let's Work Together
           </a>
         </div>
 
@@ -64,9 +64,9 @@ export default function Navbar() {
               <span className="mobile-link-num">02</span>
               <span className="mobile-link-text">Services</span>
             </a>
-            <a href="#why-me" className="mobile-nav-link" onClick={closeMenu}>
+            <a href="#about" className="mobile-nav-link" onClick={closeMenu}>
               <span className="mobile-link-num">03</span>
-              <span className="mobile-link-text">Why Work With Me</span>
+              <span className="mobile-link-text">About Frame Rush</span>
             </a>
             <a href="#process" className="mobile-nav-link" onClick={closeMenu}>
               <span className="mobile-link-num">04</span>
@@ -81,7 +81,7 @@ export default function Navbar() {
           <div className="mobile-menu-footer">
             <div className="mobile-status">
               <span className="status-dot"></span>
-              <span>Available for US E-Commerce Projects</span>
+              <span>Founder-Led AI Creative Studio</span>
             </div>
             <a href="#contact" className="btn btn-primary mobile-cta-btn" onClick={closeMenu}>
               Let's Work Together
